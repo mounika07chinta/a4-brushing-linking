@@ -1,71 +1,56 @@
-# Assignment 4 – Brushing and Linking
+OPTIONAL OPTIONAL OPTIONAL OPTIONAL OPTIONAL Assignment 4 - Brushing and Linking
+===
 
-## Live Visualization Link
-(Add your GitHub Pages link here after enabling Pages)
+The primary aim of this assignment is to showcase your **individual** skills at supporting interactive experiences with visualizations.
 
-Example:
-https://yourusername.github.io/a4OPTIONAL-linkedviews/
+### Your Task
 
+Your task is to craft a visualization with a dataset of your choosing, and to specifically support brushing and linking of some kind to support exploration through two or more views of the data.
+
+By linked views, we mean:
+
+- Have at least two separate visualizations (likely separate SVGs), that visualize data, possibly with different techniques.
+- Linked views means that interacting in one updates the other, and vice versa. Think about the interaction flow that leads to good user experience and aligns with tasks you've identified.
+
+Examples of linked views include:
+- A large central map or scatterplot, with ancillary histograms that can be used to filter-- perhaps time or other dimensions
+
+
+Incorporating a brief writeup with your visualization is a good idea.
+Communicate what the original vision was, what the major issues were, and what new things can be seen with your multiple linked views.
+
+### More on Linking Views
+One of the most powerful techniques for mitigating the shortcomings of a given visualization is to link it with other views.
+
+Linking a map to a bar or scatterplot, for instance, may allow you to overcome the shortcomings of a map.
+
+In general, linking visualizations allows you to explore different parts of the data between views, and mitigates the shortcomings of a given view by pairing it with other views.
+
+For this assignment, we want to see at least two linked views, in that interactions in one view updates the other, and vice versa. Many multiple views visualizations use more than two views, so consider such directions as possibilities for tech/design achievements. Be sure to think about what views work best for given tasks, and try to iterate/prototype if possible.
+
+Requirements
 ---
 
-## Description
+0. Your code should be forked from the GitHub repo and linked using GitHub pages.
+1. Your project should load a dataset you found on the web from the vis you're remixing. You may extract the data by sight if necessary. Put this file in your repo.
+2. Your project should use d3 to build a visualization of the dataset. 
+3. Your writeup (readme.md in the repo) should contain the following:
 
-This project presents an interactive data visualization using the Teen Mental Health dataset. It consists of two linked views:
+- Working link to the visualization hosted on gh-pages or other external sources.
+- Concise description and screenshot of your visualization.
+- Description of the technical achievements you attempted with this visualization.
+- Description of the design achievements you attempted with this visualization.
 
-1. A scatterplot showing the relationship between sleep hours and stress level.
-2. A bar chart showing the distribution of depression labels.
+4. Submit a pull request and name it as follow
+```
+a4-your Gh username-your first name-your lastname
 
-The goal of this visualization is to help users explore how sleep and stress relate to depression using interactive techniques.
+```
 
+Extra Links
 ---
 
-## Interaction Features
-
-- **Brushing (Scatterplot → Bar Chart):**
-  Users can drag a selection box over the scatterplot to select a subset of points. The bar chart updates dynamically to show depression counts only for the selected data.
-
-- **Linking (Bar Chart → Scatterplot):**
-  Clicking on a bar (Depression / No Depression) highlights the corresponding data points in the scatterplot.
-
-- **Reset Button:**
-  Clears all selections and returns both charts to their original state.
-
----
-
-## Screenshot
-
-(Add a screenshot of your final visualization here)
-
----
-
-## Technical Achievements
-
-- Implemented interactive visualization using D3.js
-- Used `d3.brush()` for brushing interaction
-- Used dynamic data filtering to update linked views
-- Created two coordinated views with bidirectional interaction
-- Managed scales, axes, and SVG elements manually
-
----
-
-## Design Decisions
-
-- A scatterplot was used to visualize the relationship between two continuous variables (sleep hours and stress level).
-- A bar chart was used to summarize categorical data (depression label).
-- Color encoding was used to differentiate gender (male vs female).
-- Brushing and linking were implemented to allow intuitive data exploration.
-- Fixed y-axis scale in the bar chart to make changes clearly visible.
-
----
-
-## Dataset
-
-Teen Mental Health Dataset  
-(Source: Public dataset used for academic purposes)
-
----
-
-## Author
-
-Your Name: (Replace with your name)
-GitHub Username: (Replace with your GitHub username)
+- https://observablehq.com/@philippkoytek/d3-part-3-brushing-and-linking
+- https://github.com/d3/d3-brush
+- https://observablehq.com/collection/@d3/d3-brush
+- https://observablehq.com/@d3/focus-context?collection=@d3/d3-brush
